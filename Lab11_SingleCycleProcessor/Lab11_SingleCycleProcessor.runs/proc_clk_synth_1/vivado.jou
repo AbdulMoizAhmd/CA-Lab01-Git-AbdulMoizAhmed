@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Fri Nov 20 14:48:22 2026
+# Process ID: 15740
+# Current directory: C:/Users/aa08811/Lab11_SingleCycleProcessor/Lab11_SingleCycleProcessor.runs/proc_clk_synth_1
+# Command line: vivado.exe -log proc_clk.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source proc_clk.tcl
+# Log file: C:/Users/aa08811/Lab11_SingleCycleProcessor/Lab11_SingleCycleProcessor.runs/proc_clk_synth_1/proc_clk.vds
+# Journal file: C:/Users/aa08811/Lab11_SingleCycleProcessor/Lab11_SingleCycleProcessor.runs/proc_clk_synth_1\vivado.jou
+#-----------------------------------------------------------
+source proc_clk.tcl -notrace

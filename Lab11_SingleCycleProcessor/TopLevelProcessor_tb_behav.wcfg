@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="TopLevelProcessor_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="TopLevelProcessor_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="56963fs"></ZoomEndTime>
+      <Cursor1Time time="132000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="24" />
+   <wvobject fp_name="/TopLevelProcessor_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/switches" type="array">
+      <obj_property name="ElementShortName">switches[15:0]</obj_property>
+      <obj_property name="ObjectShortName">switches[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/leds" type="array">
+      <obj_property name="ElementShortName">leds[15:0]</obj_property>
+      <obj_property name="ObjectShortName">leds[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/currentPC" type="array">
+      <obj_property name="ElementShortName">currentPC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">currentPC[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/instruction" type="array">
+      <obj_property name="ElementShortName">instruction[31:0]</obj_property>
+      <obj_property name="ObjectShortName">instruction[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/immediate" type="array">
+      <obj_property name="ElementShortName">immediate[31:0]</obj_property>
+      <obj_property name="ObjectShortName">immediate[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/RegWrite" type="logic">
+      <obj_property name="ElementShortName">RegWrite</obj_property>
+      <obj_property name="ObjectShortName">RegWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/ALUSrc" type="logic">
+      <obj_property name="ElementShortName">ALUSrc</obj_property>
+      <obj_property name="ObjectShortName">ALUSrc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/MemRead" type="logic">
+      <obj_property name="ElementShortName">MemRead</obj_property>
+      <obj_property name="ObjectShortName">MemRead</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/MemWrite" type="logic">
+      <obj_property name="ElementShortName">MemWrite</obj_property>
+      <obj_property name="ObjectShortName">MemWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/MemtoReg" type="logic">
+      <obj_property name="ElementShortName">MemtoReg</obj_property>
+      <obj_property name="ObjectShortName">MemtoReg</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/Branch" type="logic">
+      <obj_property name="ElementShortName">Branch</obj_property>
+      <obj_property name="ObjectShortName">Branch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/ALUOp" type="array">
+      <obj_property name="ElementShortName">ALUOp[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUOp[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/readData1" type="array">
+      <obj_property name="ElementShortName">readData1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">readData1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/ALUControlSignal" type="array">
+      <obj_property name="ElementShortName">ALUControlSignal[3:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUControlSignal[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/readData2" type="array">
+      <obj_property name="ElementShortName">readData2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">readData2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/aluInputB" type="array">
+      <obj_property name="ElementShortName">aluInputB[31:0]</obj_property>
+      <obj_property name="ObjectShortName">aluInputB[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/aluResult" type="array">
+      <obj_property name="ElementShortName">aluResult[31:0]</obj_property>
+      <obj_property name="ObjectShortName">aluResult[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/Zero" type="logic">
+      <obj_property name="ElementShortName">Zero</obj_property>
+      <obj_property name="ObjectShortName">Zero</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/PCSrc" type="logic">
+      <obj_property name="ElementShortName">PCSrc</obj_property>
+      <obj_property name="ObjectShortName">PCSrc</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/memoryReadData" type="array">
+      <obj_property name="ElementShortName">memoryReadData[31:0]</obj_property>
+      <obj_property name="ObjectShortName">memoryReadData[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/writeBackData" type="array">
+      <obj_property name="ElementShortName">writeBackData[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeBackData[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TopLevelProcessor_tb/dut/leds" type="array">
+      <obj_property name="ElementShortName">leds[15:0]</obj_property>
+      <obj_property name="ObjectShortName">leds[15:0]</obj_property>
+   </wvobject>
+</wave_config>
